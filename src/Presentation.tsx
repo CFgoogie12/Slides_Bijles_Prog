@@ -8,16 +8,24 @@ import 'reveal.js/theme/serif.css'
 import {MakeExistSlide} from "./slides/MakeExistSlide.tsx";
 import {KISSSlide} from "./slides/KISSSlide.tsx";
 import {NamingThingsSlide} from "./slides/NamingThingsSlide.tsx";
+import {TipsAndTricksTitleSlide} from "./slides/TipsAndTricksTitleSlide.tsx";
+import {DocumentationSlide} from "./slides/DocumentationSlide.tsx";
+import {AIIsStupidSlide} from "./slides/AIIsStupidSlide.tsx";
 
 export function Presentation() {
     return (
         <Deck>
             <StartSlide/>
+            {/*PART I*/}
             <PrinciplesTitleSlide/>
             <SingleResponsibilitySlide/>
             <MakeExistSlide/>
             <KISSSlide/>
             <NamingThingsSlide/>
+            {/*PART II*/}
+            <TipsAndTricksTitleSlide/>
+            <DocumentationSlide/>
+            <AIIsStupidSlide/>
         </Deck>
     );
 }

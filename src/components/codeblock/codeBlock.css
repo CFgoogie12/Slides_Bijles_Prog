@@ -1,0 +1,18 @@
+.code-block {
+    width: 100%;
+    text-align: left;
+    border: 1px solid beige;
+    border-radius: 10px;
+    overflow: visible;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.code-block-code {
+    display: block;
+    font-size: 0.75em !important;
+    line-height: 1.45 !important;
+    padding: 0.85em 1em !important;
+    white-space: pre-wrap;      /* wraps lines while keeping indentation & newlines */
+    overflow-wrap: anywhere;    /* breaks long tokens if needed */
+    overflow-x: visible;        /* removes horizontal slider */
+}

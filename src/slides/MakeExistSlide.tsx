@@ -3,8 +3,7 @@ import {Slide} from "@revealjs/react";
 export function MakeExistSlide() {
     return (
         <Slide>
-            <h3>Make it exist first,</h3>
-            <h3>then make it look good</h3>
+            <img height="600" src="/mieftmilg.png" alt="nen alt text om mijnen IDE gerust te stellen"/>
         </Slide>
     )
 }

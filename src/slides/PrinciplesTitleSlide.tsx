@@ -4,7 +4,7 @@ export function PrinciplesTitleSlide() {
     return (
         <Slide>
             <h1>Part I</h1>
-            <p>Een paar principes</p>
+            <h5>Een paar principes</h5>
         </Slide>
     )
 }
