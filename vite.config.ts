@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
     plugins: [react()],
-    base: '/Slides_Bijles_Prog/',
+    base: 'https://cfgoogie12.github.io/Slides_Bijles_Prog/',
 });
